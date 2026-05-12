@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="CategoryChipCell" id="gTV-IL-0wX" customClass="CategoryChipCell" customModule="StyleTabAppTeamX" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="514" height="170"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="514" height="170"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gu9-ts-fnS">
+                        <rect key="frame" x="0.0" y="0.0" width="514" height="170"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="CHJ-mq-2Sh">
+                                <rect key="frame" x="14" y="6" width="486" height="158"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="CHJ-mq-2Sh" secondAttribute="bottom" constant="6" id="V1U-or-S88"/>
+                            <constraint firstItem="CHJ-mq-2Sh" firstAttribute="leading" secondItem="gu9-ts-fnS" secondAttribute="leading" constant="14" id="Yfq-H7-e1J"/>
+                            <constraint firstItem="CHJ-mq-2Sh" firstAttribute="top" secondItem="gu9-ts-fnS" secondAttribute="top" constant="6" id="aIo-It-rsf"/>
+                            <constraint firstAttribute="trailing" secondItem="CHJ-mq-2Sh" secondAttribute="trailing" constant="14" id="r9R-Pk-C2u"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="gu9-ts-fnS" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="9id-8F-XZL"/>
+                <constraint firstItem="gu9-ts-fnS" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="CtN-wN-iq8"/>
+                <constraint firstAttribute="trailing" secondItem="gu9-ts-fnS" secondAttribute="trailing" id="DAN-fF-Uab"/>
+                <constraint firstItem="gu9-ts-fnS" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="HMS-iF-lQN"/>
+                <constraint firstItem="gu9-ts-fnS" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="Us5-JK-pQ5"/>
+                <constraint firstAttribute="trailing" secondItem="gu9-ts-fnS" secondAttribute="trailing" id="arL-wh-BMk"/>
+                <constraint firstAttribute="bottom" secondItem="gu9-ts-fnS" secondAttribute="bottom" id="gPq-sl-peG"/>
+                <constraint firstAttribute="bottom" secondItem="gu9-ts-fnS" secondAttribute="bottom" id="sYe-jh-qBK"/>
+            </constraints>
+            <size key="customSize" width="514" height="170"/>
+            <connections>
+                <outlet property="containerView" destination="gu9-ts-fnS" id="txD-q1-PCG"/>
+                <outlet property="titleLabel" destination="CHJ-mq-2Sh" id="6nh-qd-TeQ"/>
+            </connections>
+            <point key="canvasLocation" x="493.12977099236639" y="195.77464788732397"/>
+        </collectionViewCell>
+    </objects>
+</document>

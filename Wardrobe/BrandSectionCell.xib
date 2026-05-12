@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="BrandSectionCell" customModule="StyleTabAppTeamX" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="378" height="120"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="378" height="120"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gd6-t4-ej8">
+                        <rect key="frame" x="0.0" y="0.0" width="378" height="120"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Brand" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HRr-Gg-NHq">
+                                <rect key="frame" x="16.000000000000004" y="16" width="45.333333333333343" height="32"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="e.g., Zara, H&amp;M, Nike, Gucci..." textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="XTt-Tg-2cv">
+                                <rect key="frame" x="16" y="60" width="346" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="1Lz-Cv-kJX"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="HRr-Gg-NHq" firstAttribute="leading" secondItem="gd6-t4-ej8" secondAttribute="leading" constant="16" id="H5G-19-XDw"/>
+                            <constraint firstAttribute="bottom" secondItem="XTt-Tg-2cv" secondAttribute="bottom" constant="16" id="Jc7-Sx-058"/>
+                            <constraint firstAttribute="trailing" secondItem="XTt-Tg-2cv" secondAttribute="trailing" constant="16" id="RZc-vD-YtA"/>
+                            <constraint firstItem="XTt-Tg-2cv" firstAttribute="top" secondItem="HRr-Gg-NHq" secondAttribute="bottom" constant="12" id="WFv-bN-mdD"/>
+                            <constraint firstItem="HRr-Gg-NHq" firstAttribute="top" secondItem="gd6-t4-ej8" secondAttribute="top" constant="16" id="cgm-PP-lLt"/>
+                            <constraint firstItem="XTt-Tg-2cv" firstAttribute="leading" secondItem="gd6-t4-ej8" secondAttribute="leading" constant="16" id="hEl-UY-68R"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="gd6-t4-ej8" secondAttribute="trailing" id="5fy-En-VAh"/>
+                <constraint firstAttribute="bottom" secondItem="gd6-t4-ej8" secondAttribute="bottom" id="UPa-0E-LK0"/>
+                <constraint firstItem="gd6-t4-ej8" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="WqX-pn-A8o"/>
+                <constraint firstItem="gd6-t4-ej8" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="rWO-b1-9dF"/>
+            </constraints>
+            <size key="customSize" width="378" height="120"/>
+            <connections>
+                <outlet property="textField" destination="XTt-Tg-2cv" id="5tg-xq-SHm"/>
+                <outlet property="titleLabel" destination="HRr-Gg-NHq" id="KWH-th-nBY"/>
+            </connections>
+            <point key="canvasLocation" x="325.19083969465646" y="137.32394366197184"/>
+        </collectionViewCell>
+    </objects>
+</document>

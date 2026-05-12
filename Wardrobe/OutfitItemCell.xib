@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="OutfitItemCell" id="gTV-IL-0wX" customClass="OutfitItemCell" customModule="StyleTabAppTeamX" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="239" height="235"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="239" height="235"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="D2F-vx-qFr">
+                        <rect key="frame" x="0.0" y="0.0" width="239" height="160"/>
+                        <color key="backgroundColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="160" id="sfg-BT-nNL"/>
+                        </constraints>
+                    </imageView>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ajm-VS-iI5">
+                        <rect key="frame" x="189" y="9" width="30" height="30"/>
+                        <color key="backgroundColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="30" id="HDd-uj-Lqu"/>
+                            <constraint firstAttribute="height" constant="30" id="qYT-QY-KIa"/>
+                        </constraints>
+                        <color key="tintColor" systemColor="systemPinkColor"/>
+                        <state key="normal" title="Button"/>
+                        <buttonConfiguration key="configuration" style="plain" image="heart.fill" catalog="system" cornerStyle="capsule">
+                            <color key="baseForegroundColor" systemColor="systemPurpleColor"/>
+                        </buttonConfiguration>
+                    </button>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Summer Vibes" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eUz-Gl-7XD">
+                        <rect key="frame" x="16" y="172" width="223" height="17"/>
+                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="14"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Casual.AI" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Uzf-5r-t04">
+                        <rect key="frame" x="16.000000000000004" y="194" width="53.333333333333343" height="14.333333333333343"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="ajm-VS-iI5" secondAttribute="trailing" constant="20" id="2p7-fK-hgq"/>
+                <constraint firstItem="eUz-Gl-7XD" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="16" id="49R-Ra-j97"/>
+                <constraint firstItem="D2F-vx-qFr" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="6Mp-K6-3qR"/>
+                <constraint firstItem="D2F-vx-qFr" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="6Qi-QN-3AV"/>
+                <constraint firstAttribute="trailing" secondItem="D2F-vx-qFr" secondAttribute="trailing" id="C5R-hn-orN"/>
+                <constraint firstItem="eUz-Gl-7XD" firstAttribute="top" secondItem="D2F-vx-qFr" secondAttribute="bottom" constant="12" id="ChX-NR-6Oe"/>
+                <constraint firstItem="ajm-VS-iI5" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="9" id="HJn-4P-Ew5"/>
+                <constraint firstItem="Uzf-5r-t04" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="16" id="KIn-dw-6ct"/>
+                <constraint firstItem="Uzf-5r-t04" firstAttribute="top" secondItem="eUz-Gl-7XD" secondAttribute="bottom" constant="6" id="Lqk-KF-ZbE"/>
+                <constraint firstAttribute="bottom" secondItem="Uzf-5r-t04" secondAttribute="bottom" constant="20" id="O1C-pI-sdF"/>
+                <constraint firstAttribute="trailing" secondItem="eUz-Gl-7XD" secondAttribute="trailing" id="Owf-ER-8hB"/>
+            </constraints>
+            <size key="customSize" width="239" height="235"/>
+            <connections>
+                <outlet property="heartButton" destination="ajm-VS-iI5" id="m0o-4N-t5i"/>
+                <outlet property="mainImageView" destination="D2F-vx-qFr" id="lFC-VA-35i"/>
+                <outlet property="subtitleLabel" destination="Uzf-5r-t04" id="vlq-q0-0RO"/>
+                <outlet property="titleLabel" destination="eUz-Gl-7XD" id="9UU-aJ-8w8"/>
+            </connections>
+            <point key="canvasLocation" x="196.18320610687022" y="108.09859154929578"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="heart.fill" catalog="system" width="128" height="107"/>
+        <systemColor name="systemPinkColor">
+            <color red="1" green="0.1764705882" blue="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemPurpleColor">
+            <color red="0.68627450980000004" green="0.32156862749999998" blue="0.87058823529999996" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

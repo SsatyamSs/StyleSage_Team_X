@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "style_tryon_mannequin.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

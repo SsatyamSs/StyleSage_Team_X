@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="CategoryDetailCell" customModule="StyleTabAppTeamX" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="391" height="279"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="391" height="279"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="f1r-GD-0IA">
+                        <rect key="frame" x="0.0" y="0.0" width="391" height="279"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="8UV-ac-r3c">
+                                <rect key="frame" x="12" y="12" width="367" height="255"/>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="8UV-ac-r3c" secondAttribute="trailing" constant="12" id="0Un-bE-pkf"/>
+                            <constraint firstAttribute="bottom" secondItem="8UV-ac-r3c" secondAttribute="bottom" constant="12" id="qFa-Qn-Fyj"/>
+                            <constraint firstItem="8UV-ac-r3c" firstAttribute="leading" secondItem="f1r-GD-0IA" secondAttribute="leading" constant="12" id="s6Z-1l-NdT"/>
+                            <constraint firstItem="8UV-ac-r3c" firstAttribute="top" secondItem="f1r-GD-0IA" secondAttribute="top" constant="12" id="xr6-s1-hUk"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="f1r-GD-0IA" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="08E-6V-glN"/>
+                <constraint firstItem="f1r-GD-0IA" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="RQH-Nb-sku"/>
+                <constraint firstAttribute="trailing" secondItem="f1r-GD-0IA" secondAttribute="trailing" id="Ttc-2B-Q4f"/>
+                <constraint firstAttribute="bottom" secondItem="f1r-GD-0IA" secondAttribute="bottom" id="yLl-xF-HLh"/>
+            </constraints>
+            <size key="customSize" width="391" height="279"/>
+            <connections>
+                <outlet property="containerView" destination="f1r-GD-0IA" id="IoU-Ib-NLd"/>
+                <outlet property="stackView" destination="8UV-ac-r3c" id="6S2-yT-Gok"/>
+            </connections>
+            <point key="canvasLocation" x="399.23664122137404" y="234.1549295774648"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
